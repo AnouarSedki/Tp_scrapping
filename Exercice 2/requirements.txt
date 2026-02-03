@@ -1,0 +1,22 @@
+# UI
+streamlit==1.41.1
+
+# Web scraping / loading
+requests==2.32.5
+beautifulsoup4==4.12.3
+lxml==5.3.0
+
+# RAG / LangChain (versions compatibles entre elles)
+langchain==0.2.16
+langchain-core==0.2.38
+langchain-community==0.2.16
+langchain-text-splitters==0.2.4
+
+# Vector store
+chromadb==0.5.5
+
+# Embeddings (HuggingFace)
+sentence-transformers==3.0.1
+
+# Config
+python-dotenv==1.0.1
